@@ -1,0 +1,16 @@
+node_modules
+.next
+dist
+frontend-local
+frontend.zip
+*.zip
+*.log
+tsconfig.tsbuildinfo
+_test_write
+
+.git
+.env
+.env.*
+
+Dockerfile
+docker-compose.yml
